@@ -1,3 +1,4 @@
+
 const express = require('express');
 
 const sequelize = require('./config/db');
@@ -15,8 +16,10 @@ app.get('/', (req, res) => res.send('API aktif!'));
 
 
 // tambahkan routing kamu dibawah sini
+const userRoutes = require('./routes/user.route');
 
 
+app.use('/api/users', userRoutes);
 
 // Koneksi ke database
 
